@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Frontiir is a Myanmar‑based technology company founded in 2013 that designs and develops patented network systems, high‑tech hardware devices, and provides enterprise ICT services. It operates the Myanmar Net ISP, offers mobile applications, fintech digital payments, and insurtech solutions, and focuses on bridging the global digital divide through connectivity, innovation, and community development.
+Frontiir is a Myanmar‑based technology company delivering enterprise ICT services, high‑tech hardware, and digital connectivity solutions. It operates the Frontiir network, provides cloud services, DIA & international connectivity, and supports innovation through research centers and consumer products. The company focuses on bridging the digital divide in Myanmar, offering fintech, mobile wallets, and insurtech solutions while maintaining a commitment to community development and sustainable network growth.
 
-**Areas:** Company · Technology · Telecommunications · Myanmar · ICT
+**Areas:** Company · ICT · Connectivity · FinTech · Myanmar · Cloud
 
 ## Frontiir on APIs.io
 
 Everything profiled for Frontiir is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/frontiir/](https://apis.io/providers/frontiir/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Frontiir API](https://apis.io/apis/frontiir/frontiir-api/) — API information not publicly documented.
 
 ### Published properties
 
@@ -94,18 +90,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.5** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 3.7** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
-| Discoverability | 55.4 |
+| Discoverability | 46.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
+| Developer ergonomics | 6.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 6.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -119,7 +115,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -136,7 +132,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Telecommunications
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/frontiir/](https://apis.io/providers/frontiir/).
 
